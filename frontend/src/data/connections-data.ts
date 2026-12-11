@@ -1,0 +1,24 @@
+export type ConnectionTone = "cyan" | "violet" | "magenta" | "amber";
+export type Connection = {
+  id: string;
+  peerId: number;
+  name: string;
+  userId: string;
+  initials: string;
+  tone: ConnectionTone;
+  profileImageUrl?: string | null;
+  college: string;
+  department: string;
+  year: string;
+  bio: string;
+  teaches: readonly { name: string; level: string; category: string }[];
+  learns: readonly { name: string; category: string }[];
+  date: string;
+  rating: number | null;
+  availability: string;
+  mode: "Connection";
+  online: boolean | null;
+  portfolio: string;
+  links: readonly { label: string; url: string }[];
+  preferences: string;
+};
